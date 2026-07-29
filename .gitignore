@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual Environments
+venv/
+.venv/
+.env
+
+# VSCode
+.vscode/
+
+# Vector Database
+vectorstore/*.faiss
+vectorstore/*.pkl
+
+# PDFs
+data/*.pdf
+
+# Logs
+*.log
